@@ -1,7 +1,5 @@
 Composite aditive model
 
+Please download the code from the following URL:
 
-Please fill the Code Access Request Form before downloading the code.
-
-
-https://wj.sjtu.edu.cn/q/rVTcmqGe
+https://pan.baidu.com/s/1O8nCgGDq5x-x-PUzniwbAQ?pwd=v25b#list/path=%2F
